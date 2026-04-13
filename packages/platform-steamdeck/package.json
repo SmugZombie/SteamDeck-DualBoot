@@ -1,0 +1,12 @@
+{
+  "name": "@steamdeck-dualboot/platform-steamdeck",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "dependencies": {
+    "@steamdeck-dualboot/shared": "workspace:*",
+    "zod": "^4.1.5"
+  }
+}

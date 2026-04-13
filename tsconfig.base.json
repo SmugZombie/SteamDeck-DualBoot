@@ -1,0 +1,41 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true,
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "noImplicitOverride": true,
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "skipLibCheck": true,
+    "types": [
+      "node"
+    ],
+    "baseUrl": ".",
+    "paths": {
+      "@steamdeck-dualboot/shared": [
+        "packages/shared/src/index.ts"
+      ],
+      "@steamdeck-dualboot/core": [
+        "packages/core/src/index.ts"
+      ],
+      "@steamdeck-dualboot/platform-steamdeck": [
+        "packages/platform-steamdeck/src/index.ts"
+      ],
+      "@steamdeck-dualboot/disk": [
+        "packages/disk/src/index.ts"
+      ],
+      "@steamdeck-dualboot/efi": [
+        "packages/efi/src/index.ts"
+      ],
+      "@steamdeck-dualboot/bootmanagers": [
+        "packages/bootmanagers/src/index.ts"
+      ]
+    }
+  }
+}

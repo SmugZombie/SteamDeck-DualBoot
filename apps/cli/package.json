@@ -1,0 +1,24 @@
+{
+  "name": "@steamdeck-dualboot/cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "steamdeck-dualboot": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc -b",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@steamdeck-dualboot/bootmanagers": "workspace:*",
+    "@steamdeck-dualboot/core": "workspace:*",
+    "@steamdeck-dualboot/disk": "workspace:*",
+    "@steamdeck-dualboot/efi": "workspace:*",
+    "@steamdeck-dualboot/platform-steamdeck": "workspace:*",
+    "@steamdeck-dualboot/shared": "workspace:*",
+    "commander": "^14.0.1",
+    "pino": "^9.9.0",
+    "zod": "^4.1.5"
+  }
+}
