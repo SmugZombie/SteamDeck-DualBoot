@@ -104,6 +104,12 @@ Do not use it without a verified backup and a recovery path you understand.
 3. Install workspace dependencies:
 
 ```bash
+./scripts/install-deps.sh
+```
+
+Manual alternative:
+
+```bash
 pnpm install
 pnpm build
 ```
@@ -126,6 +132,14 @@ node apps/cli/dist/index.js inspect
 pnpm install
 pnpm build
 pnpm test
+```
+
+There is also a helper installer:
+
+```bash
+./scripts/install-deps.sh
+./scripts/install-deps.sh --system-only
+./scripts/install-deps.sh --workspace-only
 ```
 
 The CLI stays thin by design. All risky logic lives in reusable services under `packages/*`.
